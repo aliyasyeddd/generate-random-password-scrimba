@@ -52,6 +52,12 @@ button {
     height: 36px;
     width: 200px;
 }
+
+.generate-btn {
+   cursor: pointer;
+}
+
+
 .password-btn {
     background-color: #273549;
     color: #5DEF92;
